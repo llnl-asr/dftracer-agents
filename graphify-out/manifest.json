@@ -1,1542 +1,717 @@
 {
-  ".agents/skills/genesis_run/scripts/genesis_audit.py": {
-    "mtime": 1787844060.999919,
-    "ast_hash": "c390d925b4f7edf571ae667a8e21db86",
+  "bundled-verifiers/documented_tools_exist.py": {
+    "mtime": 1787005258.1930563,
+    "ast_hash": "5c733ff6beae8ab3336e4aceeb4bfd3f",
     "semantic_hash": ""
   },
-  ".agents/skills/genesis_run/scripts/genesis_check_compacted.py": {
-    "mtime": 1787844541.5995984,
-    "ast_hash": "249ce506445f321656b8e6131a72e489",
+  "bundled-verifiers/privacy_rules_hold.py": {
+    "mtime": 1787007730.5078535,
+    "ast_hash": "5710646127b53f70607942e4f293bbb4",
     "semantic_hash": ""
   },
-  ".agents/skills/genesis_run/scripts/genesis_readme.py": {
-    "mtime": 1787844061.0809202,
-    "ast_hash": "7666d8b00e2efdde52d85d7f85d798c5",
+  "phronix/.phronix/verifiers/documented_tools_exist.py": {
+    "mtime": 1787005258.1930563,
+    "ast_hash": "5c733ff6beae8ab3336e4aceeb4bfd3f",
     "semantic_hash": ""
   },
-  ".agents/skills/genesis_run/scripts/genesis_validate.py": {
-    "mtime": 1787844061.1609266,
-    "ast_hash": "6d6b7d4e6fe9bc2aa9c020bad9f974e5",
+  "phronix/.phronix/verifiers/privacy_rules_hold.py": {
+    "mtime": 1787007730.5078535,
+    "ast_hash": "5710646127b53f70607942e4f293bbb4",
     "semantic_hash": ""
   },
-  ".agents/workspace/.claude/hooks/inject_context.py": {
-    "mtime": 1786066765.475007,
-    "ast_hash": "7899c7122f9d4f156a1dc2799d342e43",
+  "phronix/__init__.py": {
+    "mtime": 1787002379.4993048,
+    "ast_hash": "dc021a90b68dbe84329c8448890f35b8",
     "semantic_hash": ""
   },
-  ".agents/workspace/.codex/hooks/inject_context.py": {
-    "mtime": 1788969510.2370641,
-    "ast_hash": "7899c7122f9d4f156a1dc2799d342e43",
+  "phronix/_version.py": {
+    "mtime": 1787699712.1630852,
+    "ast_hash": "336ac5e98aed4c1b991c54d58686449f",
     "semantic_hash": ""
   },
-  ".agents/workspace/.codex/hooks/phronix_context_hook.py": {
-    "mtime": 1788969540.2013235,
-    "ast_hash": "0285398c3a503dc068491c4f3de10b33",
+  "phronix/agent_templates.py": {
+    "mtime": 1787379676.5272014,
+    "ast_hash": "39e33e460329ecdee1a4b7e54dd14981",
     "semantic_hash": ""
   },
-  ".agents/workspace/.codex/hooks/phronix_inject_context.py": {
-    "mtime": 1788969502.3621273,
-    "ast_hash": "0285398c3a503dc068491c4f3de10b33",
+  "phronix/agents.py": {
+    "mtime": 1787379813.9308994,
+    "ast_hash": "dc0ac3eb3fcc347f9954d981effc3601",
     "semantic_hash": ""
   },
-  "__init__.py": {
-    "mtime": 1783645699.519081,
-    "ast_hash": "6c499dbfd6cad859da89bd80e50d4314",
+  "phronix/bootstrap.py": {
+    "mtime": 1787066610.8976107,
+    "ast_hash": "cc4be71673d29f6916f2c0b03d08ad8a",
     "semantic_hash": ""
   },
-  "_version.py": {
-    "mtime": 1785963390.19098,
-    "ast_hash": "9d855816301c036ac91605a17fe89911",
+  "phronix/bus.py": {
+    "mtime": 1787246839.2710838,
+    "ast_hash": "c6e0cfce828973e6519623e8d1945cf7",
     "semantic_hash": ""
   },
-  "agent_templates.py": {
-    "mtime": 1786061267.473686,
-    "ast_hash": "9633f9e314de2e8d568e441a80597273",
+  "phronix/capabilities.py": {
+    "mtime": 1788970941.9075973,
+    "ast_hash": "59c244ca0ff59249c70c8d06260afb7a",
     "semantic_hash": ""
   },
-  "agents.py": {
-    "mtime": 1783645699.529136,
-    "ast_hash": "2c10380fa08379f9a0dd31839f10e2d0",
+  "phronix/cli.py": {
+    "mtime": 1788969286.508391,
+    "ast_hash": "b6383be8e5c5d4d5726ce8b128f244a0",
     "semantic_hash": ""
   },
-  "bootstrap.py": {
-    "mtime": 1786068833.038935,
-    "ast_hash": "bd6af02655182902afdda9fbcbe15ee3",
+  "phronix/complexity.py": {
+    "mtime": 1787007408.6267755,
+    "ast_hash": "e6ca924fced7d141f5b97de2d9162730",
     "semantic_hash": ""
   },
-  "context_middleware.py": {
-    "mtime": 1786066515.637208,
-    "ast_hash": "f67c9580819b0dcbc4a3c8020e5030fd",
+  "phronix/context_middleware.py": {
+    "mtime": 1787002967.9622848,
+    "ast_hash": "283b267ac828c49fd1955ff92d0a33e7",
     "semantic_hash": ""
   },
-  "context_pack.py": {
-    "mtime": 1786066745.760132,
-    "ast_hash": "1ba9459f84ab40a03135512f03abf653",
+  "phronix/context_pack.py": {
+    "mtime": 1787002943.4592636,
+    "ast_hash": "2001f6f1f0be78cd3a0e89835248f0a1",
     "semantic_hash": ""
   },
-  "env_setup.py": {
-    "mtime": 1783872421.021468,
-    "ast_hash": "674ff36e5b60bbcb6dfbeab3d9232418",
+  "phronix/contribute.py": {
+    "mtime": 1787379676.534201,
+    "ast_hash": "142f35176ca48db6af073c259b93d8c5",
     "semantic_hash": ""
   },
-  "harness_models.py": {
-    "mtime": 1786062379.136208,
-    "ast_hash": "57f39b0f80c706bfe2a8f4d54eb912f6",
+  "phronix/correctors.py": {
+    "mtime": 1787006756.4476354,
+    "ast_hash": "961ca1f0aab1da36653e7c0ed2dd68c3",
     "semantic_hash": ""
   },
-  "hook_entry.py": {
-    "mtime": 1786066752.984202,
-    "ast_hash": "b23e4125ecbfdfd746df1825a47a6d07",
+  "phronix/harness_models.py": {
+    "mtime": 1787379676.5402005,
+    "ast_hash": "c267df5a67b71f752562534293e4a1e9",
     "semantic_hash": ""
   },
-  "hooks.py": {
-    "mtime": 1786067640.542997,
-    "ast_hash": "5b6e83160b6cbf2cb060857558a5fca2",
+  "phronix/hook_entry.py": {
+    "mtime": 1788969540.064511,
+    "ast_hash": "ec4ad278d517dae66501acc9bc8d66f8",
     "semantic_hash": ""
   },
-  "mcp_server.py": {
-    "mtime": 1786066831.210927,
-    "ast_hash": "66d24e3da9d286873f3ebea6022bda0b",
+  "phronix/hooks.py": {
+    "mtime": 1788969564.0245593,
+    "ast_hash": "23f3d07b8ebc19abb9b8f784c7e639e1",
     "semantic_hash": ""
   },
-  "mcp_setup.py": {
-    "mtime": 1786981845.102724,
-    "ast_hash": "ab5e0d581f4a87430c2de4b8aa0d2a91",
+  "phronix/knowledge_graph.py": {
+    "mtime": 1787006352.9899848,
+    "ast_hash": "00dc16a1cd44482a5c512e6d6eb1f33b",
     "semantic_hash": ""
   },
-  "mcp_tools/__init__.py": {
-    "mtime": 1783311791.288116,
-    "ast_hash": "865b90d5bcc3652112e571b53ea990b7",
+  "phronix/layers.py": {
+    "mtime": 1788291061.4542212,
+    "ast_hash": "dcd75a9d152115f22a6c8006c3146ab7",
     "semantic_hash": ""
   },
-  "mcp_tools/mcp_service_factory.py": {
-    "mtime": 1783311791.290125,
-    "ast_hash": "1a8cc7d3345944d8406e762f3ece38b8",
+  "phronix/mcp_server.py": {
+    "mtime": 1787256372.4717426,
+    "ast_hash": "3630ce959684be592d0dde230aceb539",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/__init__.py": {
-    "mtime": 1783311791.293111,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+  "phronix/mcp_setup.py": {
+    "mtime": 1787003116.9688675,
+    "ast_hash": "2b7b2434310d62d63c0a527d33dc4bf9",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/annotations/__init__.py": {
-    "mtime": 1783311791.295114,
-    "ast_hash": "b58a3073776d832eed7ba88e492380b7",
+  "phronix/mcp_tools/__init__.py": {
+    "mtime": 1788284105.3037899,
+    "ast_hash": "a1e08f671adb2697e3efd48aed3840de",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/annotations/annotate_c.py": {
-    "mtime": 1783311791.297111,
-    "ast_hash": "abb0faa6f756c9afd116f2c5174abac7",
+  "phronix/mcp_tools/tools/__init__.py": {
+    "mtime": 1787003230.1828365,
+    "ast_hash": "90889d727d347d922e83db547cc40d22",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/annotations/annotate_cpp.py": {
-    "mtime": 1783311791.298139,
-    "ast_hash": "3e9c6920b1b9f442585bdf3ebcbed834",
+  "phronix/mcp_tools/tools/authoring_service.py": {
+    "mtime": 1787007091.861414,
+    "ast_hash": "eee7d8be2f47c34b6530426e3b17d6be",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/annotations/annotate_python.py": {
-    "mtime": 1783311791.300136,
-    "ast_hash": "2e2b91a51898062110ad72e2ee9f4b84",
+  "phronix/mcp_tools/tools/capability_service.py": {
+    "mtime": 1788227406.0882528,
+    "ast_hash": "b20c0756ee01ab34b255021eb6e83bad",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/dftracer/__init__.py": {
-    "mtime": 1783311791.301824,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+  "phronix/mcp_tools/tools/complexity_service.py": {
+    "mtime": 1787007357.2552862,
+    "ast_hash": "43c137d23f4ce13d00bcd6d4ea98c713",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/dftracer/_flux_exec.py": {
-    "mtime": 1785091305.744158,
-    "ast_hash": "236458f5e4ca1d2c1e05617f1314bc1e",
+  "phronix/mcp_tools/tools/context_service.py": {
+    "mtime": 1787437850.3419554,
+    "ast_hash": "929e4fdbe0fac6384a1dd73fb37ee72c",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/dftracer/agent_trace_service.py": {
-    "mtime": 1785801891.8133,
-    "ast_hash": "41bec4ddfbd0b44d34c46dee72010037",
+  "phronix/mcp_tools/tools/conversation_service.py": {
+    "mtime": 1788218293.0301065,
+    "ast_hash": "a48381c4f965583b1c0d4585a5f675ed",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/dftracer/dfanalyzer_service.py": {
-    "mtime": 1785091973.067827,
-    "ast_hash": "11b0b3fd92a0689ae08d1c96f37af137",
+  "phronix/mcp_tools/tools/graph_service.py": {
+    "mtime": 1787003302.1987624,
+    "ast_hash": "5cee2d12672298a43c8f5d1d2ac8f0be",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/dftracer/dfdiagnoser_service.py": {
-    "mtime": 1785091973.070792,
-    "ast_hash": "f968185b0151aa5a54546196407d5c21",
+  "phronix/mcp_tools/tools/layout_service.py": {
+    "mtime": 1788235733.63892,
+    "ast_hash": "65544ac2324bff7a74170451ac519c76",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/dftracer/dftracer_plot_service.py": {
-    "mtime": 1785522706.402165,
-    "ast_hash": "5d1b662b547ce34148cf0a4a9ba6bfbf",
+  "phronix/mcp_tools/tools/memory_service.py": {
+    "mtime": 1787003282.7664268,
+    "ast_hash": "0b31d4cfa4362f60106b1930e35b0a96",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/dftracer/dftracer_service.py": {
-    "mtime": 1783872421.03081,
-    "ast_hash": "264e82da0677efbe20f8a4a308cffc41",
+  "phronix/mcp_tools/tools/privacy_service.py": {
+    "mtime": 1787007743.1391914,
+    "ast_hash": "aae893752b6639f9f935cdafe56f7687",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/dftracer/dftracer_utils_service.py": {
-    "mtime": 1785581331.338242,
-    "ast_hash": "1b7e3d378dff5e9d21a033f69b6628dc",
+  "phronix/mcp_tools/tools/profiling_service.py": {
+    "mtime": 1787010546.7751317,
+    "ast_hash": "0afb65d39de41a1997d7986451247fbb",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/dftracer/docs_service.py": {
-    "mtime": 1783311791.32382,
-    "ast_hash": "28dc6fbdd42d5588bc0193ea92f2e5b7",
+  "phronix/mcp_tools/tools/research_service.py": {
+    "mtime": 1787691154.886126,
+    "ast_hash": "99c6b67f295ac0fafec0864022c92b0b",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/dftracer/skills_service.py": {
-    "mtime": 1786068856.317935,
-    "ast_hash": "62e49ca1b1b53c87adf1beb497041088",
+  "phronix/mcp_tools/tools/schema_service.py": {
+    "mtime": 1788228780.2513216,
+    "ast_hash": "cfc341544ead51c368940777afe00054",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/optimizations/__init__.py": {
-    "mtime": 1783872421.032552,
-    "ast_hash": "54c6a7899500b5c61ff2dde3af2268fa",
+  "phronix/mcp_tools/tools/skills_service.py": {
+    "mtime": 1787246339.7508476,
+    "ast_hash": "6e6ce17e20aae84d5952d24b75e2695f",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/optimizations/context_search.py": {
-    "mtime": 1783872421.034554,
-    "ast_hash": "ca0dd7115e31029fa00a0f2193326fa7",
+  "phronix/mcp_tools/tools/solution_service.py": {
+    "mtime": 1788285576.5330646,
+    "ast_hash": "8f5c481ea8c9d8e1de8730612dc15853",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/optimizations/diagnose.py": {
-    "mtime": 1785091973.072445,
-    "ast_hash": "e06ab34d98c277d7eafb1b22a1fd0837",
+  "phronix/mcp_tools/tools/sync_service.py": {
+    "mtime": 1787004592.8994458,
+    "ast_hash": "2456cc5ac91511bc8cff68b39e4937cf",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/optimizations/iteration.py": {
-    "mtime": 1785522706.408408,
-    "ast_hash": "50d67b5059b3e8649cfe5dca54bfc8d4",
+  "phronix/mcp_tools/tools/verification_service.py": {
+    "mtime": 1787004862.1353164,
+    "ast_hash": "d53d099b18aea9d9da5af9f81dd515b9",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/optimizations/knowledge_base.py": {
-    "mtime": 1785522706.414388,
-    "ast_hash": "c04d8931964947c999079dbd0a8bab50",
+  "phronix/memory.py": {
+    "mtime": 1787446532.7206416,
+    "ast_hash": "6365d0e5c5ecd15de5b3587e5ba1e5ae",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/optimizations/levels.py": {
-    "mtime": 1785522706.421393,
-    "ast_hash": "c8015bdeba2dd3888ddb4559d47263ab",
+  "phronix/memory_graph.py": {
+    "mtime": 1787446532.7256415,
+    "ast_hash": "82eeaaacb76baa78fc727b4aa986b9ee",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/optimizations/memory.py": {
-    "mtime": 1783311791.40805,
-    "ast_hash": "8a5d108d9ff46de38538c6ba44016a47",
+  "phronix/permissions.py": {
+    "mtime": 1787011201.1274557,
+    "ast_hash": "c718649628e279280c3594d110b4dc5f",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/optimizations/orchestrator.py": {
-    "mtime": 1783311791.435963,
-    "ast_hash": "11cc55c600df4a9b2f4db933bb36c755",
+  "phronix/privacy.py": {
+    "mtime": 1789087217.3792489,
+    "ast_hash": "d6c60a27f054a348750db9fb2e7fa268",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/optimizations/strategies.py": {
-    "mtime": 1783872421.041538,
-    "ast_hash": "e9b018f46109400df9a2e56d095e8ddd",
+  "phronix/profiling/__init__.py": {
+    "mtime": 1787010505.3984315,
+    "ast_hash": "7bb42c2f3c2f4c01dc75e4374d8d5548",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/papers/__init__.py": {
-    "mtime": 1783311791.44687,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+  "phronix/profiling/aggregate.py": {
+    "mtime": 1787010791.2256866,
+    "ast_hash": "ba634ec38720cb663466d8e63aca4cef",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/papers/academic_service.py": {
-    "mtime": 1785522706.429227,
-    "ast_hash": "060a026d9dd779844579751e6f658449",
+  "phronix/profiling/client.py": {
+    "mtime": 1787011119.9673533,
+    "ast_hash": "237e72d7c86422c430e6f312e4024c73",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/papers/local_library_service.py": {
-    "mtime": 1783872421.049543,
-    "ast_hash": "fb530e55e6cf2706bcf5a81f13ff15bd",
+  "phronix/profiling/collector.py": {
+    "mtime": 1787010794.175509,
+    "ast_hash": "0ecc99e478a5cb0f6ce8d9f6fe6b6374",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/papers/rag_service.py": {
-    "mtime": 1783872421.053535,
-    "ast_hash": "efa92a7c48bdc3c5e337784c288ea882",
+  "phronix/profiling/mlflow_sink.py": {
+    "mtime": 1787010442.5227244,
+    "ast_hash": "29a91cd30393f796a68f04873bc35bfa",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/__init__.py": {
-    "mtime": 1783311791.451197,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+  "phronix/profiling/otlp.py": {
+    "mtime": 1787010370.8895464,
+    "ast_hash": "ee2d527a0984f86e9ef82e9bf68aca3a",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/annotation.py": {
-    "mtime": 1785911320.836819,
-    "ast_hash": "7917229528e6bac21b0eb64ccce8874d",
+  "phronix/research.py": {
+    "mtime": 1788228643.6277769,
+    "ast_hash": "6918287207c1faf36a38a7f3c742a2cf",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/annotation_ai.py": {
-    "mtime": 1783872421.063365,
-    "ast_hash": "e84b1525a979215db0cc8d1792ad57de",
+  "phronix/skill_schema.py": {
+    "mtime": 1789059442.211252,
+    "ast_hash": "0e29881d1d5ceb40bc9981fdfba6cfac",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/annotation_clang.py": {
-    "mtime": 1786610967.134717,
-    "ast_hash": "bd91384f2ae3d7a714ed60ecd5a0dd35",
+  "phronix/skills.py": {
+    "mtime": 1788975390.332257,
+    "ast_hash": "edb98162f7fdaa8258478ed608fe700a",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/annotation_filter.py": {
-    "mtime": 1783372413.238784,
-    "ast_hash": "9749b67696b2fcd9eb695106798ca8f5",
+  "phronix/stack.py": {
+    "mtime": 1787010637.203479,
+    "ast_hash": "4021b61087b5e73448c481a7203eabe6",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/annotation_python.py": {
-    "mtime": 1785522706.436755,
-    "ast_hash": "658dd3ed1cf8dd45a9f9b11fbe061e27",
+  "phronix/tuning.py": {
+    "mtime": 1787246740.3644884,
+    "ast_hash": "f5c5cddd2cf23342af1605eb619aa47d",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/annotation_validate.py": {
-    "mtime": 1783872421.07253,
-    "ast_hash": "bb2019d9561aee87f1d89b2e0663eec2",
+  "phronix/verification.py": {
+    "mtime": 1787005834.045804,
+    "ast_hash": "46e81f2e07e2fcc84d5f1347430ea0a9",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/build.py": {
-    "mtime": 1783311791.464231,
-    "ast_hash": "088f2ff6df210474151643049a19d58d",
+  "bundled-memory/MEMORY.md": {
+    "mtime": 1788973449.0851521,
+    "ast_hash": "4caaf4b8879ff4abbee7d55671599268",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/code_graph.py": {
-    "mtime": 1788984472.3126729,
-    "ast_hash": "411cf3e8281dac43e376c07ac3aed85b",
+  "bundled-skills/phronix-agent-authoring/LESSONS.md": {
+    "mtime": 1787006643.2422752,
+    "ast_hash": "ab33346f2716c83f9071f817f15b1d08",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/config_search.py": {
-    "mtime": 1783872421.076519,
-    "ast_hash": "b276d22084c38be8dd7ed6967a0dc46a",
+  "bundled-skills/phronix-agent-authoring/SKILL.md": {
+    "mtime": 1787006643.2412763,
+    "ast_hash": "703e6e61231efb4c55952c2358f9eac9",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/detection.py": {
-    "mtime": 1788987511.9704504,
-    "ast_hash": "6abd6f6ae432c402bab90a7595ee1536",
+  "bundled-skills/phronix-build-solution/SKILL.md": {
+    "mtime": 1787459285.7911294,
+    "ast_hash": "1e3aafbea4ef819923a040ec1ddc555b",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/final_report.py": {
-    "mtime": 1785522706.442702,
-    "ast_hash": "22ad01d64058a77bfdd94a560746fc4f",
+  "bundled-skills/phronix-capability-authoring/LESSONS.md": {
+    "mtime": 1787006643.233515,
+    "ast_hash": "c406ddb077f4f6da8ba1fe833ca60a8e",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/install.py": {
-    "mtime": 1789098110.6377807,
-    "ast_hash": "894e8edd223c2bc94aafa977210f620d",
+  "bundled-skills/phronix-capability-authoring/SKILL.md": {
+    "mtime": 1787006643.233515,
+    "ast_hash": "49942ddeac635b90879784e7acc70d4e",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/lessons_sync.py": {
-    "mtime": 1783645699.684844,
-    "ast_hash": "56af2d4382c0cc5f15c654a5d7d82107",
+  "bundled-skills/phronix-complexity/LESSONS.md": {
+    "mtime": 1787007494.2506094,
+    "ast_hash": "d975167b191ad8f5ab5e1762a5d733f0",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/ml_pipeline.py": {
-    "mtime": 1783645699.686857,
-    "ast_hash": "361e10882d06c4210e202421278a3140",
+  "bundled-skills/phronix-complexity/SKILL.md": {
+    "mtime": 1787007494.2456093,
+    "ast_hash": "3907b8114f87c4cfed2829663b256fc3",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/mlflow_tracker.py": {
-    "mtime": 1783311791.472236,
-    "ast_hash": "1af7c793215fbddc9cc930b7e590f799",
+  "bundled-skills/phronix-context-economy/LESSONS.md": {
+    "mtime": 1787006711.2669866,
+    "ast_hash": "f1b39c049bbe04ada20db2b5aad1608b",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/pipeline_tools.py": {
-    "mtime": 1783872417.66125,
-    "ast_hash": "ff53f824faf8dbb7db2ff2aa5e6867e9",
+  "bundled-skills/phronix-context-economy/SKILL.md": {
+    "mtime": 1787006711.26598,
+    "ast_hash": "9a3e749a5b42d66ce1020caba3f04f05",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/privacy_tools.py": {
-    "mtime": 1784850319.552175,
-    "ast_hash": "9cd41ad624c3d91b739885b9a4948b55",
+  "bundled-skills/phronix-deployment/LESSONS.md": {
+    "mtime": 1787011420.4992974,
+    "ast_hash": "b1f704fba030b9f2e2b5f062136befbb",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/profiling.py": {
-    "mtime": 1783645699.692906,
-    "ast_hash": "a1bd1c8ac9fae83674ac18128bef8681",
+  "bundled-skills/phronix-deployment/SKILL.md": {
+    "mtime": 1787011420.4972975,
+    "ast_hash": "b643afc546ea2678e20882a91e4b24f1",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/python_cost.py": {
-    "mtime": 1783645699.706885,
-    "ast_hash": "a19abb333a96f3b246996edd5dab7646",
+  "bundled-skills/phronix-diagnosis-pivot/SKILL.md": {
+    "mtime": 1787327115.5465264,
+    "ast_hash": "5395ba1fc67a46ffa75f6a409d1edf04",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/session_tools.py": {
-    "mtime": 1789097971.3027117,
-    "ast_hash": "2049eb26d2711f1e097410781c277f65",
+  "bundled-skills/phronix-explore-idea/SKILL.md": {
+    "mtime": 1787691253.586822,
+    "ast_hash": "c99afb587ef64da2b026797f2cec848a",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/source_parser.py": {
-    "mtime": 1786598201.442505,
-    "ast_hash": "4b235786c916886ee1d063ab9a37640e",
+  "bundled-skills/phronix-learn-from-attempt/SKILL.md": {
+    "mtime": 1787762948.5222347,
+    "ast_hash": "3184461b4bf3c21cf9684bf2702da07a",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/session/workspace.py": {
-    "mtime": 1789097953.5907872,
-    "ast_hash": "8365ea6c37f68d092dbfc8ee57006cac",
+  "bundled-skills/phronix-learning-capture/SKILL.md": {
+    "mtime": 1788231371.9436576,
+    "ast_hash": "bf5ecb0226ddce4a1af3355d86b15b96",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/system/__init__.py": {
-    "mtime": 1783311791.497097,
-    "ast_hash": "665d3452112c8e8932591a423a9e4c2b",
+  "bundled-skills/phronix-learning-reconcile/SKILL.md": {
+    "mtime": 1787459554.3216817,
+    "ast_hash": "b9b9f02749c738f072b5ea50f34a8827",
     "semantic_hash": ""
   },
-  "mcp_tools/tools/system/system_service.py": {
-    "mtime": 1786983828.9509547,
-    "ast_hash": "8bc99ca6c39da4d6cefb0220c433038b",
+  "bundled-skills/phronix-memory/LESSONS.md": {
+    "mtime": 1787006711.2789776,
+    "ast_hash": "20f4171da3604222dede0760b5ebf02e",
     "semantic_hash": ""
   },
-  "memory_graph.py": {
-    "mtime": 1786066891.996084,
-    "ast_hash": "141746804711abe7b1811759761b970c",
+  "bundled-skills/phronix-memory/SKILL.md": {
+    "mtime": 1787006711.2769775,
+    "ast_hash": "b474cdc2d96210c78c2cb363f5fd9a02",
     "semantic_hash": ""
   },
-  "permissions.py": {
-    "mtime": 1786983696.4707272,
-    "ast_hash": "19bd325bbe7c42b2196a872f509eda94",
+  "bundled-skills/phronix-privacy/LESSONS.md": {
+    "mtime": 1787006711.2728617,
+    "ast_hash": "9d32410c035a15766f8892e61436666b",
     "semantic_hash": ""
   },
-  "privacy.py": {
-    "mtime": 1783645699.931064,
-    "ast_hash": "6048a98e7ca4b5369a4a51f14a4ba54f",
+  "bundled-skills/phronix-privacy/SKILL.md": {
+    "mtime": 1787086184.3662782,
+    "ast_hash": "9c08890e4b0c70e6f0730e2b9e869608",
     "semantic_hash": ""
   },
-  "profiling/__init__.py": {
-    "mtime": 1783645699.93275,
-    "ast_hash": "6838b1f8b32d9ecaa59dd1bfc3a353f6",
+  "bundled-skills/phronix-profiling/LESSONS.md": {
+    "mtime": 1787011420.4935913,
+    "ast_hash": "b66d5810516b9692a5ac8bec02aa6ddf",
     "semantic_hash": ""
   },
-  "profiling/aggregate.py": {
-    "mtime": 1783645699.935726,
-    "ast_hash": "d5bd3c9a971080ab0b91081bd1773dbf",
+  "bundled-skills/phronix-profiling/SKILL.md": {
+    "mtime": 1787011420.4925907,
+    "ast_hash": "a2e57f292a88d0c6babe49c31b3e6643",
     "semantic_hash": ""
   },
-  "profiling/client.py": {
-    "mtime": 1783645699.937809,
-    "ast_hash": "5d55df47440075cea6c64d08e3656ae2",
+  "bundled-skills/phronix-research-as-tools/SKILL.md": {
+    "mtime": 1787375683.4103842,
+    "ast_hash": "8095cd3ab1736bef4707cdde24723b4a",
     "semantic_hash": ""
   },
-  "profiling/collector.py": {
-    "mtime": 1783645699.940757,
-    "ast_hash": "fcc1c18c222f4ec938e11f68ba5015c9",
+  "bundled-skills/phronix-research-plan/SKILL.md": {
+    "mtime": 1787707858.8785264,
+    "ast_hash": "36d9fe91d51418532dae913d31a9533f",
     "semantic_hash": ""
   },
-  "profiling/mlflow_sink.py": {
-    "mtime": 1785661579.734237,
-    "ast_hash": "05b1975f5826c13afe7e95cde89207f0",
+  "bundled-skills/phronix-self-healing/LESSONS.md": {
+    "mtime": 1787006567.1636283,
+    "ast_hash": "a3ac9ed11eb5d400fefbeb5d01d606fc",
     "semantic_hash": ""
   },
-  "profiling/otlp.py": {
-    "mtime": 1783645699.945743,
-    "ast_hash": "9b3ca39a99443121f9b36b6ad31a5602",
+  "bundled-skills/phronix-self-healing/SKILL.md": {
+    "mtime": 1787379676.5116146,
+    "ast_hash": "81a7d1c09543a313c42b91f6a19aaac4",
     "semantic_hash": ""
   },
-  "profiling/procscan.py": {
-    "mtime": 1783872421.098542,
-    "ast_hash": "d42a497ef8516b0c201840237c9327a9",
+  "bundled-skills/phronix-self-learning/LESSONS.md": {
+    "mtime": 1787006567.1526358,
+    "ast_hash": "c0d4514ba6f8bf41f05a4bff5d6d7329",
     "semantic_hash": ""
   },
-  "run_mcp_service.py": {
-    "mtime": 1783311791.533113,
-    "ast_hash": "b250c8f8e16847a79d6a4272fb8ad318",
+  "bundled-skills/phronix-self-learning/SKILL.md": {
+    "mtime": 1787006567.1506374,
+    "ast_hash": "ea7e6b336717841fa012179e2a41e965",
     "semantic_hash": ""
   },
-  "skills.py": {
-    "mtime": 1783438494.295993,
-    "ast_hash": "2ab42fa01ab7151d2a4aa2cf105ff495",
+  "bundled-skills/phronix-self-research/SKILL.md": {
+    "mtime": 1787103640.184688,
+    "ast_hash": "436643f94c04db28ec9b162aeccb6490",
     "semantic_hash": ""
   },
-  "stack.py": {
-    "mtime": 1783645699.955072,
-    "ast_hash": "c0a5b29fa77b6dbaa9e04a756d6f4ed4",
+  "bundled-skills/phronix-skill-authoring/LESSONS.md": {
+    "mtime": 1787006643.2302139,
+    "ast_hash": "d41865cd77eca8219e724bdcd02be70f",
     "semantic_hash": ""
   },
-  ".agents/agents/dftracer-annotator.md": {
-    "mtime": 1783645698.760782,
-    "ast_hash": "21881220382d376c2bac978e0a7e3d2b",
+  "bundled-skills/phronix-skill-authoring/SKILL.md": {
+    "mtime": 1787459257.46987,
+    "ast_hash": "70fc54057f4c6b543d8f6fac1170a431",
     "semantic_hash": ""
   },
-  ".agents/agents/dftracer-build-smoke.md": {
-    "mtime": 1783645698.789786,
-    "ast_hash": "eda25e11441997ea4fd6f6ba84230a81",
+  "bundled-skills/phronix-solution-candidate/SKILL.md": {
+    "mtime": 1787377563.5819259,
+    "ast_hash": "197fcebed889d4f16b20bb596f221517",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotate-c/SKILL.md": {
-    "mtime": 1783872420.847547,
-    "ast_hash": "62c10fbc1f2c510d8b112438bd46807a",
+  "bundled-skills/phronix-stage-finalize/SKILL.md": {
+    "mtime": 1787375683.587875,
+    "ast_hash": "6e60760e67067963acc607c956f682c1",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotate-cpp/SKILL.md": {
-    "mtime": 1783311790.387828,
-    "ast_hash": "817222614c93250315c2f6e98e4d6d79",
+  "bundled-skills/phronix-task-research/SKILL.md": {
+    "mtime": 1788284330.0597131,
+    "ast_hash": "d38f63f8650322d07a7bbbef88120592",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotate-general/SKILL.md": {
-    "mtime": 1785657580.286487,
-    "ast_hash": "a6ec2f7a2c5eb6588546d31c62d110f0",
+  "bundled-skills/phronix-task-tracker/SKILL.md": {
+    "mtime": 1788227931.3298383,
+    "ast_hash": "b548d392e9bf094579d18a4e32d8465c",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotate-process/SKILL.md": {
-    "mtime": 1783645698.885879,
-    "ast_hash": "0ae81b751117394641d329af50ecd179",
+  "bundled-skills/phronix-trial-reconcile/SKILL.md": {
+    "mtime": 1787691154.837089,
+    "ast_hash": "2211c6181f81fe5ce18e43902ab05bcc",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotate-project/SKILL.md": {
-    "mtime": 1783645698.899779,
-    "ast_hash": "5609d81bc02be93c75788103a0bc15a6",
+  "bundled-skills/phronix-validate-exploration/SKILL.md": {
+    "mtime": 1787375683.589458,
+    "ast_hash": "5e42a0085ab11c4af489bf8630c11da1",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotate-project/lessons.md": {
-    "mtime": 1783645698.901819,
-    "ast_hash": "135205965d4d4d1e82b1d6d05035a7e1",
+  "bundled-skills/phronix-validate-ideas/SKILL.md": {
+    "mtime": 1787690500.7231693,
+    "ast_hash": "864fe1ef4f25313dc375a421fb09c5b2",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotate-project/permissions.md": {
-    "mtime": 1783645698.904782,
-    "ast_hash": "1557f8ce415119640c22937fb071107a",
+  "bundled-skills/phronix-verification/LESSONS.md": {
+    "mtime": 1787006567.157629,
+    "ast_hash": "ed20ec65cadd9a0ea2562d6d86add1c1",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotate-project/pitfalls.md": {
-    "mtime": 1783645698.906785,
-    "ast_hash": "d58da66d87ac905ff6c82e2214e54b89",
+  "bundled-skills/phronix-verification/SKILL.md": {
+    "mtime": 1787006567.1566288,
+    "ast_hash": "412e73c2bc4b37a1481d69603c175631",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotate-project/rules.md": {
-    "mtime": 1783645698.909769,
-    "ast_hash": "d122d4315fe7b509cd055d22869e87fc",
+  "phronix/.phronix/memory/MEMORY.md": {
+    "mtime": 1788973449.0851521,
+    "ast_hash": "4caaf4b8879ff4abbee7d55671599268",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotate-python/SKILL.md": {
-    "mtime": 1785657836.423261,
-    "ast_hash": "ddb7e8c9547aefc8bac9d44412ae9749",
+  "phronix/.phronix/skills/phronix-agent-authoring/LESSONS.md": {
+    "mtime": 1787006643.2422752,
+    "ast_hash": "ab33346f2716c83f9071f817f15b1d08",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotation-lessons/LESSONS_LOG.md": {
-    "mtime": 1785932474.165432,
-    "ast_hash": "9c44d3577de9334a53995d7fc6d7adfe",
+  "phronix/.phronix/skills/phronix-agent-authoring/SKILL.md": {
+    "mtime": 1787006643.2412763,
+    "ast_hash": "703e6e61231efb4c55952c2358f9eac9",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-annotation-lessons/SKILL.md": {
-    "mtime": 1786611136.309866,
-    "ast_hash": "d054e750012ad8024f61e03875b45ec3",
+  "phronix/.phronix/skills/phronix-build-solution/SKILL.md": {
+    "mtime": 1787459285.7911294,
+    "ast_hash": "1e3aafbea4ef819923a040ec1ddc555b",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-app/SKILL.md": {
-    "mtime": 1783645698.919963,
-    "ast_hash": "ea48aa997c5979381fc5b8a0a45049e8",
+  "phronix/.phronix/skills/phronix-capability-authoring/LESSONS.md": {
+    "mtime": 1787006643.233515,
+    "ast_hash": "c406ddb077f4f6da8ba1fe833ca60a8e",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-app/lessons.md": {
-    "mtime": 1783645698.921998,
-    "ast_hash": "ab06921d490728fb21257f809d4cef8e",
+  "phronix/.phronix/skills/phronix-capability-authoring/SKILL.md": {
+    "mtime": 1787006643.233515,
+    "ast_hash": "49942ddeac635b90879784e7acc70d4e",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-app/permissions.md": {
-    "mtime": 1783645698.926912,
-    "ast_hash": "591e0a8e7be4c63d2ee5e4ed3ae2b017",
+  "phronix/.phronix/skills/phronix-complexity/LESSONS.md": {
+    "mtime": 1787007494.2506094,
+    "ast_hash": "d975167b191ad8f5ab5e1762a5d733f0",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-app/pitfalls.md": {
-    "mtime": 1783645698.92902,
-    "ast_hash": "33f3f0db7650a040293d4c02324d6747",
+  "phronix/.phronix/skills/phronix-complexity/SKILL.md": {
+    "mtime": 1787007494.2456093,
+    "ast_hash": "3907b8114f87c4cfed2829663b256fc3",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-app/rules.md": {
-    "mtime": 1783645698.938938,
-    "ast_hash": "398bfcf6321506aa8d8e87c57a901be3",
+  "phronix/.phronix/skills/phronix-context-economy/LESSONS.md": {
+    "mtime": 1787006711.2669866,
+    "ast_hash": "f1b39c049bbe04ada20db2b5aad1608b",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-dftracer/SKILL.md": {
-    "mtime": 1783645698.965751,
-    "ast_hash": "2c6e5269ba770265722fcec340193a88",
+  "phronix/.phronix/skills/phronix-context-economy/SKILL.md": {
+    "mtime": 1787006711.26598,
+    "ast_hash": "9a3e749a5b42d66ce1020caba3f04f05",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-dftracer/lessons.md": {
-    "mtime": 1783645698.970794,
-    "ast_hash": "c539b133ed360ed0b42ba4bcd5275162",
+  "phronix/.phronix/skills/phronix-deployment/LESSONS.md": {
+    "mtime": 1787011420.4992974,
+    "ast_hash": "b1f704fba030b9f2e2b5f062136befbb",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-dftracer/permissions.md": {
-    "mtime": 1783645698.973763,
-    "ast_hash": "98eea1a0822abd90a7ef2722f2bb7e54",
+  "phronix/.phronix/skills/phronix-deployment/SKILL.md": {
+    "mtime": 1787011420.4972975,
+    "ast_hash": "b643afc546ea2678e20882a91e4b24f1",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-dftracer/pitfalls.md": {
-    "mtime": 1784249978.983364,
-    "ast_hash": "4ac59ab146fc3f0452c1c88e41f01c58",
+  "phronix/.phronix/skills/phronix-diagnosis-pivot/SKILL.md": {
+    "mtime": 1787327115.5465264,
+    "ast_hash": "5395ba1fc67a46ffa75f6a409d1edf04",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-dftracer/rules.md": {
-    "mtime": 1783645698.980748,
-    "ast_hash": "906ea15e4bc963e6c11c6718d9d7c02f",
+  "phronix/.phronix/skills/phronix-explore-idea/SKILL.md": {
+    "mtime": 1787691253.586822,
+    "ast_hash": "c99afb587ef64da2b026797f2cec848a",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-build-run/SKILL.md": {
-    "mtime": 1783311790.413836,
-    "ast_hash": "e6d258b327cdd73b2931acfe498e5f5f",
+  "phronix/.phronix/skills/phronix-learn-from-attempt/SKILL.md": {
+    "mtime": 1787762948.5222347,
+    "ast_hash": "3184461b4bf3c21cf9684bf2702da07a",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-cheatsheet/SKILL.md": {
-    "mtime": 1783645698.983934,
-    "ast_hash": "6e5e1627b40c3bff9fc2086213793fa0",
+  "phronix/.phronix/skills/phronix-learning-capture/SKILL.md": {
+    "mtime": 1788231371.9436576,
+    "ast_hash": "bf5ecb0226ddce4a1af3355d86b15b96",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-communication-optimization/SKILL.md": {
-    "mtime": 1785695927.985468,
-    "ast_hash": "90ca0e3e9b651fbdc64248f6e0de561e",
+  "phronix/.phronix/skills/phronix-learning-reconcile/SKILL.md": {
+    "mtime": 1787459554.3216817,
+    "ast_hash": "b9b9f02749c738f072b5ea50f34a8827",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-compute-optimization/SKILL.md": {
-    "mtime": 1785924216.070778,
-    "ast_hash": "dbe8075350772339e55a5bf680c5aae4",
+  "phronix/.phronix/skills/phronix-memory/LESSONS.md": {
+    "mtime": 1787006711.2789776,
+    "ast_hash": "20f4171da3604222dede0760b5ebf02e",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-context-economy/SKILL.md": {
-    "mtime": 1786065191.525356,
-    "ast_hash": "be687ecba9148517d7b7dfa11661b8d1",
+  "phronix/.phronix/skills/phronix-memory/SKILL.md": {
+    "mtime": 1787006711.2769775,
+    "ast_hash": "b474cdc2d96210c78c2cb363f5fd9a02",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-diagnoser/SKILL.md": {
-    "mtime": 1783645699.005768,
-    "ast_hash": "500523b4e1c031e1aa27fcc45841cd2b",
+  "phronix/.phronix/skills/phronix-privacy/LESSONS.md": {
+    "mtime": 1787006711.2728617,
+    "ast_hash": "9d32410c035a15766f8892e61436666b",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-diagnoser/lessons.md": {
-    "mtime": 1783645699.00979,
-    "ast_hash": "8e13fc9e8691ad7b3c73b96e7a642595",
+  "phronix/.phronix/skills/phronix-privacy/SKILL.md": {
+    "mtime": 1787086184.3662782,
+    "ast_hash": "9c08890e4b0c70e6f0730e2b9e869608",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-diagnoser/permissions.md": {
-    "mtime": 1783645699.021743,
-    "ast_hash": "c733e2a8d9e7ddcf0a3b36fefd3a08f3",
+  "phronix/.phronix/skills/phronix-profiling/LESSONS.md": {
+    "mtime": 1787011420.4935913,
+    "ast_hash": "b66d5810516b9692a5ac8bec02aa6ddf",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-diagnoser/pitfalls.md": {
-    "mtime": 1785659234.551945,
-    "ast_hash": "53a2030f45ca1b924c4f28b8316bc10a",
+  "phronix/.phronix/skills/phronix-profiling/SKILL.md": {
+    "mtime": 1787011420.4925907,
+    "ast_hash": "a2e57f292a88d0c6babe49c31b3e6643",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-diagnoser/rules.md": {
-    "mtime": 1784850319.363157,
-    "ast_hash": "15dc683b102dfb82205295d6c15981e4",
+  "phronix/.phronix/skills/phronix-research-as-tools/SKILL.md": {
+    "mtime": 1787375683.4103842,
+    "ast_hash": "8095cd3ab1736bef4707cdde24723b4a",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-install/SKILL.md": {
-    "mtime": 1785522706.309423,
-    "ast_hash": "0770a12a0bbc1005da2faef3a73f69af",
+  "phronix/.phronix/skills/phronix-research-plan/SKILL.md": {
+    "mtime": 1787707858.8785264,
+    "ast_hash": "36d9fe91d51418532dae913d31a9533f",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-io-optimization/SKILL.md": {
-    "mtime": 1785522706.320175,
-    "ast_hash": "edab13fa4af53eb213167485e059a314",
+  "phronix/.phronix/skills/phronix-self-healing/LESSONS.md": {
+    "mtime": 1787006567.1636283,
+    "ast_hash": "a3ac9ed11eb5d400fefbeb5d01d606fc",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-lessons/SKILL.md": {
-    "mtime": 1785659258.974913,
-    "ast_hash": "3a907b8d6bb183cd608d8bb2c4f86dcf",
+  "phronix/.phronix/skills/phronix-self-healing/SKILL.md": {
+    "mtime": 1787379676.5116146,
+    "ast_hash": "81a7d1c09543a313c42b91f6a19aaac4",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-memory-optimization/SKILL.md": {
-    "mtime": 1785695920.446489,
-    "ast_hash": "b074e2439a366d24a079eab58fc6a130",
+  "phronix/.phronix/skills/phronix-self-learning/LESSONS.md": {
+    "mtime": 1787006567.1526358,
+    "ast_hash": "c0d4514ba6f8bf41f05a4bff5d6d7329",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-ml-annotate/SKILL.md": {
-    "mtime": 1785522706.336426,
-    "ast_hash": "30555dfb792526ab926d85e4ba277a6b",
+  "phronix/.phronix/skills/phronix-self-learning/SKILL.md": {
+    "mtime": 1787006567.1506374,
+    "ast_hash": "ea7e6b336717841fa012179e2a41e965",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-optimization-kb/SKILL.md": {
-    "mtime": 1785929971.801165,
-    "ast_hash": "c1a875d5504b777e6f9469e23aab7da8",
+  "phronix/.phronix/skills/phronix-self-research/SKILL.md": {
+    "mtime": 1787103640.184688,
+    "ast_hash": "436643f94c04db28ec9b162aeccb6490",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-optimization-kb/software.md": {
-    "mtime": 1785929971.797394,
-    "ast_hash": "fc118104d7faa67a892422241cf6ae23",
+  "phronix/.phronix/skills/phronix-skill-authoring/LESSONS.md": {
+    "mtime": 1787006643.2302139,
+    "ast_hash": "d41865cd77eca8219e724bdcd02be70f",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-optimization-kb/system.md": {
-    "mtime": 1785929971.800125,
-    "ast_hash": "ab9a20ce624352be84c365beaf08d66d",
+  "phronix/.phronix/skills/phronix-skill-authoring/SKILL.md": {
+    "mtime": 1787459257.46987,
+    "ast_hash": "70fc54057f4c6b543d8f6fac1170a431",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-optimization-kb/workload.md": {
-    "mtime": 1785929971.795468,
-    "ast_hash": "49e15335b18ee39f01b69c0041f2184f",
+  "phronix/.phronix/skills/phronix-solution-candidate/SKILL.md": {
+    "mtime": 1787377563.5819259,
+    "ast_hash": "197fcebed889d4f16b20bb596f221517",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-overlap-analysis/SKILL.md": {
-    "mtime": 1784850319.382663,
-    "ast_hash": "694c98041e976eb9c6da90e60602d6c9",
+  "phronix/.phronix/skills/phronix-stage-finalize/SKILL.md": {
+    "mtime": 1787375683.587875,
+    "ast_hash": "6e60760e67067963acc607c956f682c1",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-pipeline/SKILL.md": {
-    "mtime": 1788977452.9170976,
-    "ast_hash": "38f2e8f5a2289656c31b6ba5aabcf0c9",
+  "phronix/.phronix/skills/phronix-task-research/SKILL.md": {
+    "mtime": 1788284330.0597131,
+    "ast_hash": "d38f63f8650322d07a7bbbef88120592",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-pipeline/dataloader_crash_debugging.md": {
-    "mtime": 1783317723.336748,
-    "ast_hash": "b76112565d8df0c3cd0095721b5bfadd",
+  "phronix/.phronix/skills/phronix-task-tracker/SKILL.md": {
+    "mtime": 1788227931.3298383,
+    "ast_hash": "b548d392e9bf094579d18a4e32d8465c",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-pitfalls/SKILL.md": {
-    "mtime": 1783311790.494275,
-    "ast_hash": "a245f7bc4c4f3ad371fa600c9514f484",
+  "phronix/.phronix/skills/phronix-trial-reconcile/SKILL.md": {
+    "mtime": 1787691154.837089,
+    "ast_hash": "2211c6181f81fe5ce18e43902ab05bcc",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-planning/SKILL.md": {
-    "mtime": 1783317825.621624,
-    "ast_hash": "460c20a2e628bcba54de437d8981ba46",
+  "phronix/.phronix/skills/phronix-validate-exploration/SKILL.md": {
+    "mtime": 1787375683.589458,
+    "ast_hash": "5e42a0085ab11c4af489bf8630c11da1",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-preload-run/SKILL.md": {
-    "mtime": 1783645699.0839,
-    "ast_hash": "5c600061676a336c47d1f0e4fbe63fac",
+  "phronix/.phronix/skills/phronix-validate-ideas/SKILL.md": {
+    "mtime": 1787690500.7231693,
+    "ast_hash": "864fe1ef4f25313dc375a421fb09c5b2",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-privacy-guard/SKILL.md": {
-    "mtime": 1785794103.814694,
-    "ast_hash": "f52251216b22ba0aae44725f8f72400d",
+  "phronix/.phronix/skills/phronix-verification/LESSONS.md": {
+    "mtime": 1787006567.157629,
+    "ast_hash": "ed20ec65cadd9a0ea2562d6d86add1c1",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-profiling/SKILL.md": {
-    "mtime": 1785695974.575402,
-    "ast_hash": "4c24f81d00b2a8d0d8d85d139b37994b",
+  "phronix/.phronix/skills/phronix-verification/SKILL.md": {
+    "mtime": 1787006567.1566288,
+    "ast_hash": "412e73c2bc4b37a1481d69603c175631",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-project-router/SKILL.md": {
-    "mtime": 1783645699.100112,
-    "ast_hash": "867fd89a79f625a7621361bbc8fa1f70",
+  "project-memory/MEMORY.md": {
+    "mtime": 1788973449.0940938,
+    "ast_hash": "4caaf4b8879ff4abbee7d55671599268",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-project-router/lessons.md": {
-    "mtime": 1783645699.105155,
-    "ast_hash": "86a6cb67b6b368e36c6425c908385547",
+  "project-skills/mcp-first/SKILL.md": {
+    "mtime": 1789097681.5687687,
+    "ast_hash": "cfe860f958d1db28f71db3107940ad5a",
     "semantic_hash": ""
   },
-  ".agents/skills/dftracer-project-router/permissions.md": {
-    "mtime": 1783645699.10811,
-    "ast_hash": "2602ca298c47ccd5db4ab1326a55cf4a",
-    "semantic_hash": ""
-  },
-  ".agents/skills/dftracer-project-router/pitfalls.md": {
-    "mtime": 1783645699.115101,
-    "ast_hash": "fa774a6d31ed3c682e078e924ebc4f98",
-    "semantic_hash": ""
-  },
-  ".agents/skills/dftracer-project-router/rules.md": {
-    "mtime": 1783645699.125122,
-    "ast_hash": "430fe1b2df031b4f98fad8448d4facf2",
-    "semantic_hash": ""
-  },
-  ".agents/skills/dftracer-references/SKILL.md": {
-    "mtime": 1783645699.136788,
-    "ast_hash": "c5948fb494208e7e3fca8de661f1149e",
-    "semantic_hash": ""
-  },
-  ".agents/skills/dftracer-smoke-test/SKILL.md": {
-    "mtime": 1785690916.52726,
-    "ast_hash": "1c615d678ad1559f82fcb0664eed851e",
-    "semantic_hash": ""
-  },
-  ".agents/skills/dftracer-system-detect/SKILL.md": {
-    "mtime": 1783645699.155808,
-    "ast_hash": "cc7a6adabc87687eab0eb68676adc900",
-    "semantic_hash": ""
-  },
-  ".agents/skills/dftracer-system-detect/lessons.md": {
-    "mtime": 1783645699.157811,
-    "ast_hash": "207b57ee96ce06dfb6f7ecc3f7d7abfa",
-    "semantic_hash": ""
-  },
-  ".agents/skills/dftracer-system-detect/permissions.md": {
-    "mtime": 1783645699.160841,
-    "ast_hash": "9ec97c3b36779264e827ad2e850046c8",
-    "semantic_hash": ""
-  },
-  ".agents/skills/dftracer-system-detect/pitfalls.md": {
-    "mtime": 1783645699.162827,
-    "ast_hash": "c87fcbafb32d787c8e29e82dea3f73fa",
-    "semantic_hash": ""
-  },
-  ".agents/skills/dftracer-system-detect/rules.md": {
-    "mtime": 1783645699.164805,
-    "ast_hash": "d91522cd8a81220a020ea53a21d0b502",
-    "semantic_hash": ""
-  },
-  ".agents/skills/dftracer-trace-utils/SKILL.md": {
-    "mtime": 1788156558.3419862,
-    "ast_hash": "9bbd315bed70b0ed0a166317f526f27f",
-    "semantic_hash": ""
-  },
-  ".agents/skills/flux-alloc/SKILL.md": {
-    "mtime": 1785963816.493028,
-    "ast_hash": "e180b4d7ba0d51e96734feecdccf1ca0",
-    "semantic_hash": ""
-  },
-  ".agents/skills/genesis_run/SKILL.md": {
-    "mtime": 1788373061.0302608,
-    "ast_hash": "ab31c41c2adc112878684d0b7670c9c1",
-    "semantic_hash": ""
-  },
-  ".agents/skills/slurm-alloc/SKILL.md": {
-    "mtime": 1787849075.7532256,
-    "ast_hash": "c486b72fd7e4db2f064a45ddfd3fc76d",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-autotools/SKILL.md": {
-    "mtime": 1784850319.39415,
-    "ast_hash": "91b7725dceb2376b04256cc1efda87eb",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-cmake/SKILL.md": {
-    "mtime": 1784850319.400169,
-    "ast_hash": "be8bb467601a0f7bedf3d7f013b7fe40",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-cupti/SKILL.md": {
-    "mtime": 1787809443.6836276,
-    "ast_hash": "50bd2e457a508c40ce477903bb54a0cd",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-flux-fiction/SKILL.md": {
-    "mtime": 1784850319.406142,
-    "ast_hash": "dd6682363290eb99e9475d345ce7fc7d",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-hdf5/SKILL.md": {
-    "mtime": 1786065193.016415,
-    "ast_hash": "75a0e7661e2bd86b16832611d0d64010",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-megatron-deepspeed/SKILL.md": {
-    "mtime": 1785659516.045834,
-    "ast_hash": "a137011655be691df57cdb5f52260825",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-meson/SKILL.md": {
-    "mtime": 1784850319.410233,
-    "ast_hash": "40506fa08f6629cc4719b6c0824860ff",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-molformer/SKILL.md": {
-    "mtime": 1785668303.297226,
-    "ast_hash": "68b5864f1b0cd6957f93cdd5f4b4e608",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-mpi/SKILL.md": {
-    "mtime": 1785927603.200797,
-    "ast_hash": "d4e386d935c29097728a2541148abf5b",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-mpifileutils/SKILL.md": {
-    "mtime": 1787887577.571487,
-    "ast_hash": "ab4bdfdc7199e5152f04df7ecdf3d7a6",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-papi/SKILL.md": {
-    "mtime": 1788158105.1447902,
-    "ast_hash": "63dda9021251fb09870e4e7375b3f82b",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-pecan/SKILL.md": {
-    "mtime": 1788987643.0495186,
-    "ast_hash": "fc4ddccaeb2b4f5ee303b106251ee9b6",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-pegasus/SKILL.md": {
-    "mtime": 1785091973.049855,
-    "ast_hash": "460d17cf91f5cff88e7ab6327d80a036",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-pip/SKILL.md": {
-    "mtime": 1784850319.479806,
-    "ast_hash": "bb9ebd6efa203315b887ae57df9be652",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-posix/SKILL.md": {
-    "mtime": 1783392478.363139,
-    "ast_hash": "315cd0edd9940679039c080c0b805fcb",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-ray/SKILL.md": {
-    "mtime": 1785667823.290343,
-    "ast_hash": "1e62efd5dccdfa4dd41be194b5eba08f",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-rocm/SKILL.md": {
-    "mtime": 1785927503.802791,
-    "ast_hash": "52c158372005c43393617a7b36ec070d",
-    "semantic_hash": ""
-  },
-  ".agents/skills/software-ygm/SKILL.md": {
-    "mtime": 1785911697.12497,
-    "ast_hash": "260b16a7cdee82bad47921f67b722538",
-    "semantic_hash": ""
-  },
-  ".agents/skills/system-container/SKILL.md": {
-    "mtime": 1785963819.273948,
-    "ast_hash": "0435c934d7be6f5d0911ab58f3927812",
-    "semantic_hash": ""
-  },
-  ".agents/skills/system-dane/SKILL.md": {
-    "mtime": 1787849112.35195,
-    "ast_hash": "f125683835d6447c9acb371a67858dfc",
-    "semantic_hash": ""
-  },
-  ".agents/skills/system-detect/SKILL.md": {
-    "mtime": 1785963821.908037,
-    "ast_hash": "8b0662718edfb9b23cf757ecf3e9b7a9",
-    "semantic_hash": ""
-  },
-  ".agents/skills/system-matrix/SKILL.md": {
-    "mtime": 1787845573.662393,
-    "ast_hash": "79f5dc88b8e88b9ac44e1b483f267d7e",
-    "semantic_hash": ""
-  },
-  ".agents/skills/system-tioga/SKILL.md": {
-    "mtime": 1787878516.9188235,
-    "ast_hash": "9524c8fd672348f5cc65e8c75e63cd04",
-    "semantic_hash": ""
-  },
-  ".agents/skills/system-tuolumne-rabbit/SKILL.md": {
-    "mtime": 1783392491.452898,
-    "ast_hash": "e2e0df0e10d932a4f3c33299938d3e00",
-    "semantic_hash": ""
-  },
-  ".agents/skills/system-tuolumne-spindle/SKILL.md": {
-    "mtime": 1784850319.484709,
-    "ast_hash": "bc478b8f869cf87309af4f47f7edc646",
-    "semantic_hash": ""
-  },
-  ".agents/skills/system-tuolumne/SKILL.md": {
-    "mtime": 1787887590.9572725,
-    "ast_hash": "0e501665de3cc47d5ab15b3c65c16cef",
-    "semantic_hash": ""
-  },
-  ".agents/skills/tools-dftracer-utils/SKILL.md": {
-    "mtime": 1785660530.287718,
-    "ast_hash": "b1c4174bed391cc80f26642209db79a0",
-    "semantic_hash": ""
-  },
-  ".agents/skills/tools-dftracer/SKILL.md": {
-    "mtime": 1788156542.6829531,
-    "ast_hash": "01af493129f12d4a42376aef01714c1e",
-    "semantic_hash": ""
-  },
-  ".agents/skills/tools-pydftracer/SKILL.md": {
-    "mtime": 1785522706.384678,
-    "ast_hash": "6c9a3d23c2824a1308700c059bf634ab",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-1000genome/SKILL.md": {
-    "mtime": 1785091973.055103,
-    "ast_hash": "bd2325ec633bc6a46279d33250419bc0",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-af3/SKILL.md": {
-    "mtime": 1785778834.565927,
-    "ast_hash": "813013663b6b62639a75510ec950652c",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-amg/SKILL.md": {
-    "mtime": 1788156861.3031359,
-    "ast_hash": "6021ba2be9730b3d2c984f4c71fd52be",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-amg2023/SKILL.md": {
-    "mtime": 1788156554.4863594,
-    "ast_hash": "da1de38c046f25bdd2ed0e580fd0c009",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-flashx/SKILL.md": {
-    "mtime": 1783645699.184888,
-    "ast_hash": "5d41a2860179a42ca56a5e428cf3bfa0",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-gromacs/SKILL.md": {
-    "mtime": 1786064928.132035,
-    "ast_hash": "58af7c93d2d57708903b50d7db1c8018",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-h5bench/SKILL.md": {
-    "mtime": 1783872420.911345,
-    "ast_hash": "841fac0391716dac8baa6f51c53e514e",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-ior/SKILL.md": {
-    "mtime": 1785659283.686795,
-    "ast_hash": "644aa53460edea2f76a09dd4fcf12c0b",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-kripke/SKILL.md": {
-    "mtime": 1788158082.8519137,
-    "ast_hash": "cadc6ed4b3e0a78566a093060000e621",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-laghos/SKILL.md": {
-    "mtime": 1787879844.3761785,
-    "ast_hash": "b9bc3a20955872678843127fe771f930",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-lammps-kokkos/SKILL.md": {
-    "mtime": 1788165177.6900685,
-    "ast_hash": "40b84d95bf90cf44b60bdb7b254e77f1",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-minibude/SKILL.md": {
-    "mtime": 1788155374.9237206,
-    "ast_hash": "20657a921aba261d75c25930ff14deea",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-minife/SKILL.md": {
-    "mtime": 1787812950.6627028,
-    "ast_hash": "4dd9f615af99ef3711a578ea431aece2",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-minivite/SKILL.md": {
-    "mtime": 1788157414.5170302,
-    "ast_hash": "4d62d3445c33b981d18e19aadcd7aff0",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-rajaperf/SKILL.md": {
-    "mtime": 1785929921.877249,
-    "ast_hash": "20e5081382f343ac9d4ec5c01d7d9886",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-scaffold/SKILL.md": {
-    "mtime": 1785659310.988017,
-    "ast_hash": "f268cce2b46432fab5daf21dc8c67fa9",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-smith/SKILL.md": {
-    "mtime": 1788159868.4863245,
-    "ast_hash": "8ceb8d7b0587da1839b94443ddf853ff",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-sw4/SKILL.md": {
-    "mtime": 1788159135.1222856,
-    "ast_hash": "86eac224c68d8701c135f3162385bb3e",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-vpic-kokkos/SKILL.md": {
-    "mtime": 1784249979.025545,
-    "ast_hash": "6c79bc47c8a7625030b7ba6816d4299f",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-xsbench/SKILL.md": {
-    "mtime": 1788156847.496904,
-    "ast_hash": "84c5d300580e4e321f5d8b7de2734cc0",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-ygm-bench/SKILL.md": {
-    "mtime": 1785911635.785791,
-    "ast_hash": "05f461d01555449f09aa3defa8e4e9b4",
-    "semantic_hash": ""
-  },
-  ".agents/skills/workload-ygm/SKILL.md": {
-    "mtime": 1785911718.645779,
-    "ast_hash": "49ed5fa3b72e05f0cd7fefe739157c56",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/AGENTS.md": {
-    "mtime": 1786062392.891296,
-    "ast_hash": "82b99e48bb0925dd9169748b56600808",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/CLAUDE.md": {
-    "mtime": 1785659407.751927,
-    "ast_hash": "c0f8f2cfb495f43fe68919c0a520ca6c",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/copilot-instructions.md": {
-    "mtime": 1788969294.254421,
-    "ast_hash": "43a9b08cd001c5326a7b326e0473b50b",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/MEMORY.md": {
-    "mtime": 1788165230.1396258,
-    "ast_hash": "3e22c734878b42687d5a706a872493e1",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-clang-add-braces-multiline-call-corruption.md": {
-    "mtime": 1785659756.247915,
-    "ast_hash": "11da071c1bbe548a1beee3d855f42ce4",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-clang-add-braces-overlap-corruption.md": {
-    "mtime": 1785659758.805916,
-    "ast_hash": "f6c70412995a8262d1dae85d4550389a",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-clang-annotator-silent-zero-functions.md": {
-    "mtime": 1786611454.358536,
-    "ast_hash": "e9e98d4014df4c422b8a9707471e6fa8",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-cray-papi-731-rocp-sdk-abi-segfault.md": {
-    "mtime": 1786599742.340005,
-    "ast_hash": "8121b48065a526e425744c250c96097e",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-comparator-fails-ray-molformer.md": {
-    "mtime": 1785666469.093268,
-    "ast_hash": "3d0ea1a981b4a94b94e9667cbffea643",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-crayclang-python-abi.md": {
-    "mtime": 1785659761.321874,
-    "ast_hash": "81495a2193afbaf8939de84857460c3d",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-crayclang-rpath-shadows-libstdcxx.md": {
-    "mtime": 1785659764.256853,
-    "ast_hash": "96e9ec04b0ae3a7197ff3475d19439d2",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-hip-tracing-init-ordering.md": {
-    "mtime": 1785659765.690849,
-    "ast_hash": "34821545187fa8da58178e3bccb166a1",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-rocprofiler-configure-race-and-papi-sampler-segv.md": {
-    "mtime": 1786611540.787304,
-    "ast_hash": "cb0c6abe4d789183c9e198f667cce301",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-service-hosts-must-be-pinned.md": {
-    "mtime": 1786611406.996493,
-    "ast_hash": "21323ad56073abdc0dd351e632340154",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-service-start-blocks-flux-run.md": {
-    "mtime": 1785659768.251821,
-    "ast_hash": "b6e5315f8dd6e7bae4a0541425b0945e",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-service-stop-state-path.md": {
-    "mtime": 1785659770.770844,
-    "ast_hash": "ce08f72b64e98439afacefc1d195125a",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-stale-brahma-after-pip-uninstall.md": {
-    "mtime": 1785659790.924665,
-    "ast_hash": "5827fea9ee87968d8a5f91c964998b6d",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-stats-categories-zero-events.md": {
-    "mtime": 1785667429.39314,
-    "ast_hash": "624ae9f6940d8e9fb9c9235d2ed2535f",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-torch-profiler-rocprofiler-conflict.md": {
-    "mtime": 1785659774.770777,
-    "ast_hash": "a5b58b920717e671b140d259a31e9201",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-dftracer-variorum-linked-into-app-heap-corruption.md": {
-    "mtime": 1786651396.731677,
-    "ast_hash": "304931e6115f0875404f0e51a97d0ee2",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-diagnoser-zero-observations-checkpoint.md": {
-    "mtime": 1785659776.92176,
-    "ast_hash": "d57ef8a0d2b55b7d0de5df5dbc1cedce",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug-privacy-scan-final-report-gitignore-blindspot.md": {
-    "mtime": 1785659778.545738,
-    "ast_hash": "67eed044f13d1f51f0a870ec4048adf2",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug_analyze_timeout_bytes.md": {
-    "mtime": 1785659707.766809,
-    "ast_hash": "9b41f41723b4404baa456441d8e271e2",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug_annotator_fabricated_report.md": {
-    "mtime": 1785659711.699813,
-    "ast_hash": "c533429eb804d1bfa727c0854cbbb53c",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/bug_hip_tracing_false_positive.md": {
-    "mtime": 1785659709.884775,
-    "ast_hash": "a4843eb88dba87fbdc7726d57abfcf4e",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-always-function-mode.md": {
-    "mtime": 1785659795.909097,
-    "ast_hash": "1551f10524094260af797469ae253595",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-app-pattern-swap-not-optimization.md": {
-    "mtime": 1785659804.635059,
-    "ast_hash": "2d4629e6a46f969caeb2e7cb91eebea2",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-cc-cxx-mpi-selection.md": {
-    "mtime": 1785659877.049943,
-    "ast_hash": "8b6cad54e8e6d8fdb64bb7e972b888e7",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-cross-fs-copy-verification.md": {
-    "mtime": 1787887608.2737427,
-    "ast_hash": "0b91cbd1522d527eb799d80acfc8994a",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-dftracer-analyzer-generic-preset.md": {
-    "mtime": 1785659817.22593,
-    "ast_hash": "4980b678446788ffd9a9e8aeb0321219",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-dftracer-service-node-counters.md": {
-    "mtime": 1785659823.774869,
-    "ast_hash": "559cfabff1bca055824e8d2790bdb923",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-flux-alloc-verify-scale.md": {
-    "mtime": 1785659825.899859,
-    "ast_hash": "a9dc48a1a7fd7f5605b22845e76a5056",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-flux-allocation-vs-job.md": {
-    "mtime": 1785660085.786753,
-    "ast_hash": "eb9e947e1117ca3bbdbc4d6c93e4367a",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-graph-query-context-economy.md": {
-    "mtime": 1786065203.221013,
-    "ast_hash": "9be564034c49faf71e3298686bc7e6e8",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-h5bench-session-incidents.md": {
-    "mtime": 1785659901.547793,
-    "ast_hash": "0ed9cc10a16636a0d56f082b26eb25fd",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-never-prebuilt-when-config-knobs-needed.md": {
-    "mtime": 1785888265.626231,
-    "ast_hash": "0ab326284c53b27e2f1a92344f98b803",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-shared-source-tree-race.md": {
-    "mtime": 1785659869.959,
-    "ast_hash": "8fbaea089a6fed049e54e1eb894b54d1",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback-skills-first-and-capture-every-qa.md": {
-    "mtime": 1785659109.881159,
-    "ast_hash": "8b7c80651411af3f8465e70e19c9e5e6",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_always_source_hdf5.md": {
-    "mtime": 1785659797.743091,
-    "ast_hash": "98c826f5b8dc9ab2053b7f47c7e1233b",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_analysis_parallel_workers.md": {
-    "mtime": 1785667429.441123,
-    "ast_hash": "16962b12b24d27a56814c177cb4da175",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_app_exec_cwd.md": {
-    "mtime": 1785659802.835028,
-    "ast_hash": "347362e0df66dc82cfa85f33e239bd30",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_confirm_before_skill_updates.md": {
-    "mtime": 1785659807.628032,
-    "ast_hash": "dfaebde4aafe79fdf0ea222f6e81c573",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_data_cleanup_quota.md": {
-    "mtime": 1785659809.352984,
-    "ast_hash": "3dfa570a7efe04de503a12662b273005",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_dftracer_aiml_venv.md": {
-    "mtime": 1785659811.127978,
-    "ast_hash": "58c4fae82c70dc7da7bdb47f6bf0df48",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_dftracer_install_env_vars.md": {
-    "mtime": 1785659819.397895,
-    "ast_hash": "9a1eba963fc610aab1549ecd5acd9bdb",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_dftracer_install_rocm_mpi.md": {
-    "mtime": 1785659821.366928,
-    "ast_hash": "b6ef44b2ece4c99588336fcaf1a24a83",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_flux_proxy_wrapper.md": {
-    "mtime": 1785659827.792852,
-    "ast_hash": "07614633840d4182ff87757d781ffc8e",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_hdf5_dftracer_stack.md": {
-    "mtime": 1785659829.568852,
-    "ast_hash": "9e62c9cadfe91c9de6cc8e4bc7659d9c",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_hpc_python_env.md": {
-    "mtime": 1785659831.04384,
-    "ast_hash": "d1bad0f9183af0d6e088b0dfe6989e22",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_learn_trigger_routes_to_skills.md": {
-    "mtime": 1785660304.644052,
-    "ast_hash": "e14854c6486f363be4a79be80a4e379e",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_lustre_io.md": {
-    "mtime": 1785659838.814788,
-    "ast_hash": "8c705592d4c9e5e4586bb292dc073d7c",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_mpi4py_install.md": {
-    "mtime": 1785659841.074737,
-    "ast_hash": "963013a555e68d201ff829369dc2a9ee",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_never_manual_when_restart_needed.md": {
-    "mtime": 1785659842.820808,
-    "ast_hash": "3184b1b33d2479c1eca47b59994511c8",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_optimization_pipeline_traces.md": {
-    "mtime": 1785659845.00374,
-    "ast_hash": "e89b73f857d36f979dffb0a900a7d8d0",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_pipeline_selflearning.md": {
-    "mtime": 1785659846.82168,
-    "ast_hash": "81e5f6be47c0e633d36df8972603f62a",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_privacy_anonymous.md": {
-    "mtime": 1785659848.560666,
-    "ast_hash": "732396992f3fcacc4c8acaa594c18a2d",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_profiling_at_session_create.md": {
-    "mtime": 1785659907.16072,
-    "ast_hash": "56275573e328d8eaea4fb61890ebb558",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_software_vs_workload_naming.md": {
-    "mtime": 1785659903.116738,
-    "ast_hash": "0a21df07f9955c7ade22a0c21f92b802",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_torchrun_hpc_flags.md": {
-    "mtime": 1785659854.895612,
-    "ast_hash": "6786b3303a15aba11a4f0a6cce7fd7d0",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_tuolumne_modules.md": {
-    "mtime": 1785659856.827647,
-    "ast_hash": "65b652f5a1285abf22cfef43276af246",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/feedback_working_style.md": {
-    "mtime": 1785659880.650972,
-    "ast_hash": "46c0d60b6f2f6e02f6d9a5b45ae5d52e",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/graph-tools-skill-loading.md": {
-    "mtime": 1786063111.773067,
-    "ast_hash": "f1520f7145ea2c50b3f2e5c6467e74ab",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-1000genome-workflow-optimization.md": {
-    "mtime": 1785659744.381033,
-    "ast_hash": "03b0af20c8f8a69cf056c57d6b1f540d",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-af3-msa-scaling-bucket-optimization.md": {
-    "mtime": 1785788790.077844,
-    "ast_hash": "381030128c829d43dc2915edb2e8ab64",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-amg-hypre-full-feature-dftracer-baseline.md": {
-    "mtime": 1788159964.782808,
-    "ast_hash": "767c41bbdca441deac5ba55873239f20",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-amg2023-hypre-full-feature-dftracer-baseline.md": {
-    "mtime": 1788156664.0169876,
-    "ast_hash": "6e3b19b789c65d57033fbce16181b5a4",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-h5bench-read-write-optimization.md": {
-    "mtime": 1785659719.758705,
-    "ast_hash": "c4160d8aec62351af070472c3597d154",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-ior-hdf5-optimization-dftracer-pipeline.md": {
-    "mtime": 1785659722.113698,
-    "ast_hash": "2c2a87c8be49c6cc41f52f1957baefd3",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-kripke-full-feature-dftracer-baseline.md": {
-    "mtime": 1788158157.8431444,
-    "ast_hash": "966fd0a2679b5ec0985841fd74602575",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-laghos-papi-counter-cycling-variorum.md": {
-    "mtime": 1786651456.2786734,
-    "ast_hash": "b1bc30d73a84594a8a417da0cff7ed77",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-laghos-papi-dftracer-baseline.md": {
-    "mtime": 1786632665.584584,
-    "ast_hash": "b69a84a58486e98147b2e57270efde71",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-lammps-kokkos-hip-full-feature-baseline.md": {
-    "mtime": 1788165230.135625,
-    "ast_hash": "86354096612991ad8648d73e8b6431d4",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-megatron-deepspeed-bert-optimization.md": {
-    "mtime": 1785659728.81763,
-    "ast_hash": "638a5cf4bb6d63bc21c595884aec5735",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-minibude-hip-full-feature-dftracer-baseline.md": {
-    "mtime": 1788155409.8554704,
-    "ast_hash": "2ea553bc074e762d6f1d115c5558d01f",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-minife-genesis-matrix-sweep.md": {
-    "mtime": 1787812974.417019,
-    "ast_hash": "16f2a524ef14c50c9068c8603abd189b",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-minife-papi-hip-dftracer-baseline.md": {
-    "mtime": 1786629857.738849,
-    "ast_hash": "116b24eb792fb1feb7f9c9bfefe90952",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-minife-papi-sweep-variorum.md": {
-    "mtime": 1786652681.4018354,
-    "ast_hash": "5ebf4decd933d6b8c97b26812377e786",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-minivite-fullfeature-dftracer-baseline.md": {
-    "mtime": 1788157620.7099044,
-    "ast_hash": "92a6c3a76e5d5f14db29251f49b65b44",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-molformer-optimization.md": {
-    "mtime": 1785659731.284625,
-    "ast_hash": "24845f8da9d392dae1d1348243b886cd",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-pecan-milan-dftracer-pipeline.md": {
-    "mtime": 1785659735.311085,
-    "ast_hash": "5ba90696ddf7e19c41cf9b44d270df04",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-rajaperf-hip-optimization-dftracer-pipeline.md": {
-    "mtime": 1785935411.895001,
-    "ast_hash": "8a82d4e22c4328ac344ccd3f8455509f",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-ray-molformer-4node-baseline-and-optimization-round2.md": {
-    "mtime": 1785667459.825391,
-    "ast_hash": "fba36ff6de41ebcc368d58f54285c8fb",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-ray-molformer-gcs-diagnostic.md": {
-    "mtime": 1785659738.212063,
-    "ast_hash": "de9ff84758d5103afae3d5b91851a3f7",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-scaffold-4node-full-profile-rerun.md": {
-    "mtime": 1785659905.324704,
-    "ast_hash": "3335919f7cc83a278b2ad3a188ad487f",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-smith-serac-cpu-dftracer-baseline.md": {
-    "mtime": 1788159793.0571682,
-    "ast_hash": "2f3c14b28b0d076c35cc80de3f271073",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-sw4-dftracer-full-feature-baseline.md": {
-    "mtime": 1788159171.7630877,
-    "ast_hash": "582a6a48a4d1fa5c9760af34ee9d6464",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-vpic-kokkos-8node-validation.md": {
-    "mtime": 1785659742.558032,
-    "ast_hash": "8f3c70e8ac04d7719f32546f1d154892",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-xsbench-fullfeature-dftracer-baseline.md": {
-    "mtime": 1788156666.7309656,
-    "ast_hash": "71885bed4ce5bc65617d3e63209142c1",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project-ygm-ygm-bench-dftracer-pipeline.md": {
-    "mtime": 1785911543.063441,
-    "ast_hash": "3f970ca90fd3a311b60a209172e97c4b",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project_claude_agent_models.md": {
-    "mtime": 1785659927.367068,
-    "ast_hash": "0169b23a484ee595a05bfc1c765ff0c8",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project_flashx_optimization.md": {
-    "mtime": 1785659715.698797,
-    "ast_hash": "c2a03090151b171d68ed96bf619cfcaf",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project_h5bench_dftracer_pipeline.md": {
-    "mtime": 1785659717.524726,
-    "ast_hash": "4623b9929cb1fd9627a8b3f2ec979cb5",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project_ior_optimization.md": {
-    "mtime": 1785659713.887757,
-    "ast_hash": "dce7ce3598da5ad7302433a5e1e9e159",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project_package_restructure.md": {
-    "mtime": 1785659929.849051,
-    "ast_hash": "bb2a6ba71b39b68470ed54b94f4bfa77",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project_scaffold_optimization.md": {
-    "mtime": 1785659740.380044,
-    "ast_hash": "0e0b1aef2239c301ed9cdf8fe0be268f",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/project_skills_reorg.md": {
-    "mtime": 1785659932.899007,
-    "ast_hash": "d3e2574a78a9a6234d72ae8c2b9a25c4",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/software-cupti-pointer.md": {
-    "mtime": 1787809464.9220874,
-    "ast_hash": "c30409a41de9d33d725e19f3508ee831",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/software-molformer-hip-and-torch-profiler.md": {
-    "mtime": 1785659753.677959,
-    "ast_hash": "2705f0eff09179eebefcd35c48310886",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/software-ray-molformer.md": {
-    "mtime": 1785659747.114013,
-    "ast_hash": "44ce2110fd4b2d5209c81b20e7afb2e3",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/system-dane-pointer.md": {
-    "mtime": 1787849400.5464866,
-    "ast_hash": "4e33914c702bf82530c373808cb55424",
-    "semantic_hash": ""
-  },
-  ".agents/workspace/memory/tuolumne-ior-run-with-preload-sanitize-env.md": {
-    "mtime": 1785802273.727278,
-    "ast_hash": "6ed4be5608676f7b66bd9ffed21ec7b6",
+  "user-memory/MEMORY.md": {
+    "mtime": 1788973449.0897448,
+    "ast_hash": "4caaf4b8879ff4abbee7d55671599268",
     "semantic_hash": ""
   }
 }
